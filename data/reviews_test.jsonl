@@ -1,0 +1,30 @@
+{"id": "t01", "text": "The submarine's sonar ping when something big passes underneath is the most nerve-wracking noise in gaming.", "sentiment": "positive", "themes": ["audio_visual", "story_atmosphere"]}
+{"id": "t02", "text": "Got softlocked inside a pressure door and had to restart the whole chapter.", "sentiment": "negative", "themes": ["bugs"]}
+{"id": "t03", "text": "My old laptop handles it surprisingly well on low.", "sentiment": "positive", "themes": ["performance"]}
+{"id": "t04", "text": "Waited twenty minutes for a match on Saturday evening. The player base is dead.", "sentiment": "negative", "themes": ["multiplayer"]}
+{"id": "t05", "text": "Wish there were more than two endings, I'd happily pay for an expansion.", "sentiment": "mixed", "themes": ["content", "price_value"]}
+{"id": "t06", "text": "The tutorial throws you in the deep end and never explains the depth gauge.", "sentiment": "negative", "themes": ["difficulty"]}
+{"id": "t07", "text": "Gamepad vibration when the creature is near is a nice touch, and the sticks feel great.", "sentiment": "positive", "themes": ["controls"]}
+{"id": "t08", "text": "Honestly a bit overpriced, but the scares made up for it.", "sentiment": "mixed", "themes": ["price_value", "story_atmosphere"]}
+{"id": "t09", "text": "Everything is so dark I can't see anything even with gamma maxed.", "sentiment": "negative", "themes": ["audio_visual"]}
+{"id": "t10", "text": "We laughed, we screamed, we argued about who forgot the spare tank. Peak co-op.", "sentiment": "positive", "themes": ["multiplayer"]}
+{"id": "t11", "text": "The game hitches whenever a new area streams in.", "sentiment": "negative", "themes": ["performance"]}
+{"id": "t12", "text": "Characters' lips don't match the dialogue and the hands clip through the helmet.", "sentiment": "negative", "themes": ["bugs", "audio_visual"]}
+{"id": "t13", "text": "It took me a while to get it, but once it clicked I couldn't stop playing.", "sentiment": "positive", "themes": []}
+{"id": "t14", "text": "The final boss is a damage sponge with one attack. Tedious rather than challenging.", "sentiment": "negative", "themes": ["difficulty"]}
+{"id": "t15", "text": "The mystery of what happened to the research crew kept me hooked until 3 am.", "sentiment": "positive", "themes": ["story_atmosphere"]}
+{"id": "t16", "text": "Can't invert the Y axis. In 2026. Really?", "sentiment": "negative", "themes": ["controls"]}
+{"id": "t17", "text": "Joining a friend's session drops me back to the menu every single time.", "sentiment": "negative", "themes": ["multiplayer", "bugs"]}
+{"id": "t18", "text": "Six hours for the story plus a challenge mode, about right for a small indie.", "sentiment": "positive", "themes": ["content"]}
+{"id": "t19", "text": "The bioluminescent caves look incredible, but the framerate tanks there.", "sentiment": "mixed", "themes": ["audio_visual", "performance"]}
+{"id": "t20", "text": "Bought it for my brother and me, best co-op purchase we've made.", "sentiment": "positive", "themes": ["multiplayer", "price_value"]}
+{"id": "t21", "text": "Checkpoints are miles apart, so one mistake costs you twenty minutes.", "sentiment": "negative", "themes": ["difficulty"]}
+{"id": "t22", "text": "The voice acting is wooden and the soundtrack loops too often.", "sentiment": "negative", "themes": ["audio_visual"]}
+{"id": "t23", "text": "Meh.", "sentiment": "mixed", "themes": []}
+{"id": "t24", "text": "Turning the diving lamp off to hide from the creature is such a tense mechanic.", "sentiment": "positive", "themes": ["story_atmosphere"]}
+{"id": "t25", "text": "Save file got corrupted after the update and the devs haven't replied in a week.", "sentiment": "negative", "themes": ["bugs"]}
+{"id": "t26", "text": "Menus are a pain to navigate with a mouse, everything needs a double click.", "sentiment": "negative", "themes": ["controls"]}
+{"id": "t27", "text": "After 30 hours I've seen everything. Still recommend it.", "sentiment": "positive", "themes": ["content"]}
+{"id": "t28", "text": "Rubber-banding makes the co-op boat section a nightmare.", "sentiment": "negative", "themes": ["multiplayer", "performance"]}
+{"id": "t29", "text": "Easy for anyone who's played survival games before, but the atmosphere carries it.", "sentiment": "mixed", "themes": ["difficulty", "story_atmosphere"]}
+{"id": "t30", "text": "Fair price for a polished, scary little game that runs like butter.", "sentiment": "positive", "themes": ["price_value", "story_atmosphere", "performance"]}
